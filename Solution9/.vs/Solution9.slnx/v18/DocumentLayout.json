@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\seife\\source\\repos\\Solution9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE61A1C2-AFC0-48EF-924C-BEFA3944E41D}|WebApplication1\\WebApplication1.csproj|c:\\users\\seife\\source\\repos\\solution9\\webapplication1\\model\\dto\\taskv1response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE61A1C2-AFC0-48EF-924C-BEFA3944E41D}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\model\\dto\\taskv1response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE61A1C2-AFC0-48EF-924C-BEFA3944E41D}|WebApplication1\\WebApplication1.csproj|c:\\users\\seife\\source\\repos\\solution9\\webapplication1\\webapplication1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EE61A1C2-AFC0-48EF-924C-BEFA3944E41D}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\webapplication1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE61A1C2-AFC0-48EF-924C-BEFA3944E41D}|WebApplication1\\WebApplication1.csproj|c:\\users\\seife\\source\\repos\\solution9\\webapplication1\\model\\dto\\taskv2response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE61A1C2-AFC0-48EF-924C-BEFA3944E41D}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\model\\dto\\taskv2response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE61A1C2-AFC0-48EF-924C-BEFA3944E41D}|WebApplication1\\WebApplication1.csproj|c:\\users\\seife\\source\\repos\\solution9\\webapplication1\\model\\entities\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE61A1C2-AFC0-48EF-924C-BEFA3944E41D}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\model\\entities\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE61A1C2-AFC0-48EF-924C-BEFA3944E41D}|WebApplication1\\WebApplication1.csproj|c:\\users\\seife\\source\\repos\\solution9\\webapplication1\\controllers\\tasksv1controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE61A1C2-AFC0-48EF-924C-BEFA3944E41D}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\tasksv1controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE61A1C2-AFC0-48EF-924C-BEFA3944E41D}|WebApplication1\\WebApplication1.csproj|c:\\users\\seife\\source\\repos\\solution9\\webapplication1\\controllers\\tasksv2controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE61A1C2-AFC0-48EF-924C-BEFA3944E41D}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\tasksv2controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE61A1C2-AFC0-48EF-924C-BEFA3944E41D}|WebApplication1\\WebApplication1.csproj|c:\\users\\seife\\source\\repos\\solution9\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE61A1C2-AFC0-48EF-924C-BEFA3944E41D}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TasksV2Controller.cs",
+              "DocumentMoniker": "C:\\Users\\seife\\source\\repos\\Solution9\\WebApplication1\\Controllers\\TasksV2Controller.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\TasksV2Controller.cs",
+              "ToolTip": "C:\\Users\\seife\\source\\repos\\Solution9\\WebApplication1\\Controllers\\TasksV2Controller.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\TasksV2Controller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T20:39:46.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TasksV1Controller.cs",
+              "DocumentMoniker": "C:\\Users\\seife\\source\\repos\\Solution9\\WebApplication1\\Controllers\\TasksV1Controller.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\TasksV1Controller.cs",
+              "ToolTip": "C:\\Users\\seife\\source\\repos\\Solution9\\WebApplication1\\Controllers\\TasksV1Controller.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\TasksV1Controller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T20:37:25.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\seife\\source\\repos\\Solution9\\WebApplication1\\Model\\Entities\\TaskItem.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Model\\Entities\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\seife\\source\\repos\\Solution9\\WebApplication1\\Model\\Entities\\TaskItem.cs",
+              "RelativeToolTip": "WebApplication1\\Model\\Entities\\TaskItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T20:35:50.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskV2Response.cs",
+              "DocumentMoniker": "C:\\Users\\seife\\source\\repos\\Solution9\\WebApplication1\\Model\\DTO\\TaskV2Response.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Model\\DTO\\TaskV2Response.cs",
+              "ToolTip": "C:\\Users\\seife\\source\\repos\\Solution9\\WebApplication1\\Model\\DTO\\TaskV2Response.cs",
+              "RelativeToolTip": "WebApplication1\\Model\\DTO\\TaskV2Response.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T20:34:04.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebApplication1",
+              "DocumentMoniker": "C:\\Users\\seife\\source\\repos\\Solution9\\WebApplication1\\WebApplication1.csproj",
+              "RelativeDocumentMoniker": "WebApplication1\\WebApplication1.csproj",
+              "ToolTip": "C:\\Users\\seife\\source\\repos\\Solution9\\WebApplication1\\WebApplication1.csproj",
+              "RelativeToolTip": "WebApplication1\\WebApplication1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-16T20:32:46.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaskV1Response.cs",
+              "DocumentMoniker": "C:\\Users\\seife\\source\\repos\\Solution9\\WebApplication1\\Model\\DTO\\TaskV1Response.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Model\\DTO\\TaskV1Response.cs",
+              "ToolTip": "C:\\Users\\seife\\source\\repos\\Solution9\\WebApplication1\\Model\\DTO\\TaskV1Response.cs",
+              "RelativeToolTip": "WebApplication1\\Model\\DTO\\TaskV1Response.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T20:33:21.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\seife\\source\\repos\\Solution9\\WebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Program.cs",
+              "ToolTip": "C:\\Users\\seife\\source\\repos\\Solution9\\WebApplication1\\Program.cs",
+              "RelativeToolTip": "WebApplication1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T20:17:20.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
